@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+  <rect width="1200" height="760" fill="#f6f8fb"/>
+  <rect x="70" y="56" width="1060" height="648" rx="24" fill="#ffffff" stroke="#d7e0ea"/>
+  <rect x="110" y="100" width="980" height="160" rx="18" fill="#20324a"/>
+  <text x="146" y="150" fill="#b9ddff" font-family="Arial, sans-serif" font-size="22">CUPL Foreign Studies Notice Watch</text>
+  <text x="146" y="205" fill="#ffffff" font-family="Arial, sans-serif" font-size="42" font-weight="700">法大外国语学院通知公告，每天自动归档</text>
+  <rect x="870" y="126" width="170" height="92" rx="16" fill="#2e6f95"/>
+  <text x="895" y="158" fill="#e0f7ff" font-family="Arial, sans-serif" font-size="18">当前收录</text>
+  <text x="895" y="205" fill="#ffffff" font-family="Arial, sans-serif" font-size="42" font-weight="700">20</text>
+  <rect x="110" y="295" width="690" height="52" rx="13" fill="#f0f4f8" stroke="#ccd7e5"/>
+  <text x="138" y="328" fill="#65758b" font-family="Arial, sans-serif" font-size="19">搜索标题、摘要或栏目...</text>
+  <rect x="825" y="295" width="265" height="52" rx="13" fill="#f0f4f8" stroke="#ccd7e5"/>
+  <text x="850" y="328" fill="#24364f" font-family="Arial, sans-serif" font-size="19">全部栏目</text>
+  <rect x="110" y="382" width="980" height="94" rx="18" fill="#ffffff" stroke="#dce6f2"/>
+  <text x="142" y="420" fill="#1e2f47" font-family="Arial, sans-serif" font-size="24" font-weight="700">外国语学院2026级研究生新生奖学金获奖名单公示</text>
+  <text x="142" y="454" fill="#6b7a90" font-family="Arial, sans-serif" font-size="18">2026-07-13 · 通知公告 · 公开来源归档</text>
+  <rect x="110" y="502" width="980" height="94" rx="18" fill="#ffffff" stroke="#dce6f2"/>
+  <text x="142" y="540" fill="#1e2f47" font-family="Arial, sans-serif" font-size="24" font-weight="700">全方位开展网格化招生宣传咨询活动，线上线下校友联动助力高考学子</text>
+  <text x="142" y="574" fill="#6b7a90" font-family="Arial, sans-serif" font-size="18">2026-07-07 · 新闻动态 · 支持 JSON / CSV 导出</text>
+</svg>
